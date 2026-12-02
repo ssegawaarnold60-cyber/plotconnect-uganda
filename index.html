@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d2d">
+  <title>PlotConnect Uganda | Find land with confidence</title>
+  <meta name="description" content="Discover land opportunities across Uganda with PlotConnect Uganda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">P</span><span>PlotConnect <b>Uganda</b><small>LAND • PROPERTY • OPPORTUNITY</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav"><a href="#properties">Explore land</a><a href="#how">How it works</a><a href="#brokers">For brokers</a><a href="#about">About us</a></nav>
+  <a class="nav-cta" href="#properties">Find land <span>↗</span></a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS WITH LAND</div>
+    <h1>Find a place to<br><em>put down roots.</em></h1>
+    <p>Explore land opportunities across Uganda. Clear information, direct connections and a simpler way to find your plot.</p>
+    <a class="hero-link" href="#properties">Explore available land <b>→</b></a>
+  </div>
+  <div class="search-panel">
+    <div class="search-heading"><div><strong>Find your plot</strong><small>Search land listings across Uganda</small></div><span class="search-icon">⌕</span></div>
+    <form id="searchForm" class="search-grid">
+      <label>LOCATION<select id="district"><option value="">All locations</option><option>Wakiso</option><option>Mpigi</option><option>Mukono</option><option>Kampala</option><option>Mityana</option></select></label>
+      <label>PROPERTY TYPE<select id="type"><option value="">Any type</option><option>Residential</option><option>Commercial</option><option>Agricultural</option></select></label>
+      <label>MAXIMUM PRICE<select id="maxPrice"><option value="">Any price</option><option value="10000000">UGX 10 million</option><option value="20000000">UGX 20 million</option><option value="50000000">UGX 50 million</option><option value="100000000">UGX 100 million</option></select></label>
+      <button type="submit">Search properties <span>→</span></button>
+    </form>
+  </div>
+</section>
+<section class="trust-strip">
+  <div><b>01</b><span>Discover opportunities<small>Explore land from different locations</small></span></div>
+  <div><b>02</b><span>Connect directly<small>Speak to the responsible seller</small></span></div>
+  <div><b>03</b><span>Make informed choices<small>Ask questions before you visit</small></span></div>
+</section>
+<section class="section listings" id="properties">
+  <div class="section-top"><div><div class="eyebrow green">A PLACE TO BEGIN</div><h2>Explore available land</h2><p>Browse opportunities and connect with the person listing each property.</p></div><span class="listing-count" id="listingCount">3 properties</span></div>
+  <div class="filter-row"><div class="chips"><button class="chip active" data-filter="">All properties</button><button class="chip" data-filter="Residential">Residential</button><button class="chip" data-filter="Commercial">Commercial</button><button class="chip" data-filter="Agricultural">Agricultural</button></div><select id="sort"><option value="recent">Recently added</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+  <div class="property-grid" id="propertyGrid">
+    <article class="property-card" data-district="Wakiso" data-type="Residential" data-price="25000000">
+      <div class="property-image img-one"><span class="status-pill">Example listing</span><button class="save-btn" aria-label="Save property">♡</button></div>
+      <div class="property-body"><div class="location">⌖ WAKISO DISTRICT</div><h3>Residential plot in a growing neighbourhood</h3><div class="property-meta"><span>▦ 50 × 100 ft</span><span>Residential</span></div><div class="card-bottom"><strong>UGX 25,000,000</strong><a href="#" class="details" data-property="Residential plot in a growing neighbourhood">View details →</a></div></div>
+    </article>
+    <article class="property-card" data-district="Mpigi" data-type="Agricultural" data-price="12000000">
+      <div class="property-image img-two"><span class="status-pill">Example listing</span><button class="save-btn" aria-label="Save property">♡</button></div>
+      <div class="property-body"><div class="location">⌖ MPIGI DISTRICT</div><h3>Open land suitable for farming</h3><div class="property-meta"><span>▦ 1 acre</span><span>Agricultural</span></div><div class="card-bottom"><strong>UGX 12,000,000</strong><a href="#" class="details" data-property="Open land suitable for farming">View details →</a></div></div>
+    </article>
+    <article class="property-card" data-district="Mukono" data-type="Commercial" data-price="48000000">
+      <div class="property-image img-three"><span class="status-pill">Example listing</span><button class="save-btn" aria-label="Save property">♡</button></div>
+      <div class="property-body"><div class="location">⌖ MUKONO DISTRICT</div><h3>Commercial plot near a main road</h3><div class="property-meta"><span>▦ 50 × 100 ft</span><span>Commercial</span></div><div class="card-bottom"><strong>UGX 48,000,000</strong><a href="#" class="details" data-property="Commercial plot near a main road">View details →</a></div></div>
+    </article>
+  </div>
+  <div class="empty-state" id="emptyState" hidden>No sample properties match those filters. Try a different search.</div>
+  <p class="demo-note">These are demonstration listings for the design preview, not verified properties for sale.</p>
+</section>
+<section class="broker-band" id="brokers">
+  <div class="broker-copy"><div class="eyebrow light">GROW WITH PLOTCONNECT</div><h2>Have land to sell?<br><em>Bring it to the right people.</em></h2><p>Register as a broker. Our team reviews your application first. Once approved, you can upload and manage your own property listings.</p><a href="#how" class="light-button">How broker registration works <span>→</span></a></div>
+  <div class="broker-art"><div class="art-circle"></div><div class="art-card"><span>PC</span><b>Your next listing<br>starts here.</b><small>CONNECT • LIST • GROW</small></div></div>
+</section>
+<section class="section steps" id="how">
+  <div class="section-top"><div><div class="eyebrow green">SIMPLE BY DESIGN</div><h2>How PlotConnect works</h2><p>A straightforward experience for buyers, brokers and property owners.</p></div></div>
+  <div class="steps-grid"><div><span>01</span><h3>Browse freely</h3><p>Visitors can explore available properties without creating an account.</p></div><div><span>02</span><h3>Connect with sellers</h3><p>Use the contact details and WhatsApp link on a listing to reach its broker.</p></div><div><span>03</span><h3>List as a broker</h3><p>Apply for broker access. After approval, manage your own listings independently.</p></div></div>
+</section>
+<section class="cta-section" id="about"><div><div class="eyebrow light">LAND IS A BIG DECISION</div><h2>Make your next move<br><em>with more confidence.</em></h2><p>Explore opportunities. Ask questions. Arrange a visit before making a decision.</p></div><a href="#properties">Explore properties <b>→</b></a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">P</span><span>PlotConnect <b>Uganda</b><small>LAND • PROPERTY • OPPORTUNITY</small></span></a><span>© <span id="year"></span> PlotConnect Uganda. All rights reserved.</span><span>Built to connect people with land.</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
